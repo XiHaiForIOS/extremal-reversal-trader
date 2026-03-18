@@ -1,0 +1,26 @@
+{
+  "strategy": {
+    "lookback_period": 20,
+    "confirmation_bars": 5,
+    "rsi_period": 14,
+    "rsi_oversold": 30,
+    "rsi_overbought": 70,
+    "volume_ratio": 0.5,
+    "stop_loss_pct": 0.02,
+    "take_profit_pct": 0.05,
+    "trailing_stop_pct": 0.015
+  },
+  "data": {
+    "provider": "binance",
+    "default_days": 365,
+    "data_dir": "data"
+  },
+  "database": {
+    "path": "data/trader.db"
+  },
+  "backtest": {
+    "initial_capital": 10000,
+    "commission": 0.001,
+    "slippage": 0.0005
+  }
+}

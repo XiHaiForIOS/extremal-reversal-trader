@@ -1,0 +1,27 @@
+# Extremal Reversal Trader
+
+自动回溯历史K线，使用极值反转型交易模型。
+
+## 安装
+
+```bash
+pip install -r requirements.txt
+```
+
+## 快速开始
+
+```bash
+# 1. 获取K线数据
+python -m src.fetcher --symbol BTCUSDT --days 365
+
+# 2. 运行回测
+python -m src.backtest --symbol BTCUSDT
+```
+
+## 配置
+
+编辑 `config.json` 修改策略参数。
+
+## 许可
+
+MIT
